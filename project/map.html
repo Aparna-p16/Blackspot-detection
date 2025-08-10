@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<!--
+  <head>
+    <title>Map Location</title>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCvrPOGVsVlMb7YYIdU2gjxtua44nWbMgc&callback=initMap"></script>
+    <script src="ui.html"></script> 
+    <link rel="stylesheet" href="styles1.css">
+    <script src="file.js"></script>
+  </head> 
+  -->
+
+<head>
+  <title>Map Location</title>
+
+  <!-- Map API -->
+  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCvrPOGVsVlMb7YYIdU2gjxtua44nWbMgc&callback=initMap" defer></script>
+
+  <!-- Local JS and CSS -->
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="wrapper">
+    <div class="title">
+      Blackspot Finder
+    </div>
+    <form action="#">
+      <div class="field">
+        <input type="text" id="latitude" required>
+        <label>Latitude</label>
+      </div>
+      <div class="field">
+        <input type="text" id="longitude" required>
+        <label>Longitude</label>
+      </div>
+      <div class="field">
+        <input type="submit" value="Show Location" onclick="initMap()">
+      </div>
+      
+      <div class="field">
+        <input type="text" id="accidents">
+        <label>Number of Accidents</label>
+      </div>
+      <div class="field">
+        <input type="text" id="fatalities">
+        <label>Number of Fatalities</label>
+      </div>
+      <div class="field">
+        <input type="submit" value="Classify" onclick="classifyBlackspot()">
+      </div>
+
+    </form>
+  </div>
+    
+	<div id="map" style="height:90%; width: 65%;"></div>
+</body>
+</html>
